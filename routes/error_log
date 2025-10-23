@@ -1,0 +1,4 @@
+[23-Oct-2025 12:01:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/uiixpg5rvrp9/public_html/hurriyetgsm.com/routes/web.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/uiixpg5rvrp9/public_html/hurriyetgsm.com/routes/web.php on line 6
